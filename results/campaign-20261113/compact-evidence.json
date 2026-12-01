@@ -1,0 +1,529 @@
+{
+  "schema": "fortsym-corpus-compact-evidence-v1",
+  "external_root": "<home>/data/fortsym-paperA-repaired-20261113",
+  "source_revisions": {
+    "fortsym": "dbdaf6af3a94259edfdf7898a70db24d5eb46bc2",
+    "fortsym-bench": "7dbae367f744b8535aa03dc3de656cfaa43c645c",
+    "fortgen": "d798253805264d7f334249212267212e2c928bdd",
+    "fortplot": "35a9cd26ab20cf50ba6f7347d7daf13566e0dc91",
+    "yacas": "afade5b432c9d602daefe58abfd88bd985d73e51"
+  },
+  "source_trees": {
+    "fortsym": "313ee71725c87f123f0e515c7b2dcf61cc453ee0",
+    "fortsym-bench": "c3ca19bc9ea7ad7f71226f02c45ab5e6226501a3",
+    "fortgen": "219babf27cac6c99476d5783ddf3004516d534d4",
+    "fortplot": "50d3b60cfed328cad20459d81783f1f89f11b733",
+    "yacas": "8e56f69f772cade9b65d51dc599d901d7155c6f6"
+  },
+  "inputs": {
+    "build-manifest.json": {
+      "path": "build-manifest.json",
+      "sha256": "135c035c48d9e8393362ff2ac8c764dc2dde7115bde6238f4db46b21731ba877",
+      "bytes": 11658
+    },
+    "runtime-manifest.json": {
+      "path": "runtime-manifest.json",
+      "sha256": "4d2e8678191d2156690a8b7ae14c1c2e0da55f946e3e3e028e2a70aa2bf47485",
+      "bytes": 15663
+    },
+    "source-archives.json": {
+      "path": "source-archives.json",
+      "sha256": "9bce899161085c1c761c7b78775684bfc53db0646d15dfc2cefdfbc19303bc38",
+      "bytes": 1652
+    },
+    "inventory.json": {
+      "path": "inventory.json",
+      "sha256": "c69b8617d8755e6e82395412e69480bc955da21b434415cda3865b1b7252e3d6",
+      "bytes": 135339
+    },
+    "full-summary.json": {
+      "path": "full-summary.json",
+      "sha256": "f9551385b57d6213ac926455db7ff31b482b04abcb012fd9d5b9e86ee5b0c4ff",
+      "bytes": 1503
+    },
+    "plot-counts.json": {
+      "path": "plot-counts.json",
+      "sha256": "17297760900005727b84f3e3cbf19c5b7037035f5cbc74e32997d4a1a54add08",
+      "bytes": 5648
+    },
+    "ablation.tsv": {
+      "path": "ablation.tsv",
+      "sha256": "d52afc215363edb2f1d540bd3939ccab02dfc011392ed8063533601b7688ccf4",
+      "bytes": 192889
+    },
+    "case-artifact-index.json": {
+      "path": "case-artifact-index.json",
+      "sha256": "ad2cd80e6b38636698b5c12000623dd5996debd82881307b29258ae102a38463",
+      "bytes": 2458963
+    }
+  },
+  "original_heavy_inputs": {
+    "report": {
+      "path": "full.json",
+      "sha256": "9da71670916e00887d259eeb66d7092f6a554a7d5d2224945cc64fcc60b319bd",
+      "bytes": 76859909
+    },
+    "classified": {
+      "path": "classified.json",
+      "sha256": "16a8fdab4391307a1e12b55330899d4dba8ce3b226120cf1020705769d42ad29",
+      "bytes": 76146935
+    },
+    "ablation": {
+      "path": "ablation.json",
+      "sha256": "9c96eecde83ded44e543aad75fb1d5e88295c961f6fbbc0a1c4219f6b67aab3b",
+      "bytes": 810233846
+    }
+  },
+  "observations": {
+    "scripts": 382,
+    "backend_order": [
+      "fortsym-wl",
+      "mathics",
+      "sympy"
+    ],
+    "execution_scripts": {
+      "fortsym-wl": {
+        "completed": 107,
+        "partial": 257,
+        "unsupported": 17,
+        "timeout": 1,
+        "error": 0,
+        "unavailable": 0,
+        "untranslated": 0,
+        "unreported": 0
+      },
+      "mathics": {
+        "completed": 288,
+        "partial": 0,
+        "unsupported": 0,
+        "timeout": 32,
+        "error": 62,
+        "unavailable": 0,
+        "untranslated": 0,
+        "unreported": 0
+      },
+      "sympy": {
+        "completed": 376,
+        "partial": 0,
+        "unsupported": 4,
+        "timeout": 2,
+        "error": 0,
+        "unavailable": 0,
+        "untranslated": 0,
+        "unreported": 0
+      }
+    },
+    "native_binding_outcomes": {
+      "agree": 3691,
+      "differ": 191,
+      "oracle-disagreement": 537,
+      "oracle-missing": 182,
+      "unsupported": 0,
+      "timeout": 0,
+      "error": 0,
+      "unavailable": 0
+    },
+    "native_binding_classifications": {
+      "assumption": 0,
+      "branch": 0,
+      "equivalent-form": 0,
+      "unsupported": 0,
+      "translation": 0,
+      "wrong": 0,
+      "unknown": 373
+    },
+    "native_comparison_diagnostics_scripts": {
+      "unavailable": 1
+    },
+    "classification_exclusions": {
+      "script_records": 118,
+      "protocol_records": 1,
+      "other_backend_binding_records": 688
+    },
+    "variants": {
+      "flint-exact-off": {
+        "cases": 382,
+        "lost": 14,
+        "gained": 0,
+        "changed_text": 44,
+        "retained": 4580,
+        "scripts_lost": 6,
+        "scripts_changed_text": 23,
+        "invalid_trace_pairs": 1,
+        "other_configuration_differences": 382,
+        "skipped_cases": 0
+      },
+      "flint-algebraic-off": {
+        "cases": 382,
+        "lost": 0,
+        "gained": 9,
+        "changed_text": 2,
+        "retained": 4636,
+        "scripts_lost": 0,
+        "scripts_changed_text": 2,
+        "invalid_trace_pairs": 1,
+        "other_configuration_differences": 382,
+        "skipped_cases": 0
+      },
+      "flint-direct-off": {
+        "cases": 382,
+        "lost": 14,
+        "gained": 0,
+        "changed_text": 44,
+        "retained": 4580,
+        "scripts_lost": 6,
+        "scripts_changed_text": 23,
+        "invalid_trace_pairs": 1,
+        "other_configuration_differences": 382,
+        "skipped_cases": 0
+      },
+      "symengine-eval-off": {
+        "cases": 382,
+        "lost": 22,
+        "gained": 0,
+        "changed_text": 0,
+        "retained": 4616,
+        "scripts_lost": 6,
+        "scripts_changed_text": 0,
+        "invalid_trace_pairs": 1,
+        "other_configuration_differences": 382,
+        "skipped_cases": 0
+      },
+      "all-instrumented-direct-off": {
+        "cases": 382,
+        "lost": 36,
+        "gained": 0,
+        "changed_text": 44,
+        "retained": 4558,
+        "scripts_lost": 12,
+        "scripts_changed_text": 23,
+        "invalid_trace_pairs": 1,
+        "other_configuration_differences": 382,
+        "skipped_cases": 0
+      },
+      "yacas-off": {
+        "cases": 382,
+        "lost": 0,
+        "gained": 0,
+        "changed_text": 0,
+        "retained": 4638,
+        "scripts_lost": 0,
+        "scripts_changed_text": 0,
+        "invalid_trace_pairs": 1,
+        "other_configuration_differences": 382,
+        "skipped_cases": 0
+      }
+    },
+    "meanings": {
+      "execution_scripts": "One process status per backend and script. Recorded partial executions are separate; older artifacts can have unrecorded refusals. Completion does not establish whole-script coverage.",
+      "native_binding_outcomes": "Harness comparison labels, including comparison timeouts and errors; agreement is not an independent correctness proof.",
+      "native_binding_classifications": "Native binding records emitted by the classifier, excluding script-level failures, protocol diagnostics and other backends. Evidence labels do not recheck reviewed mathematical arguments.",
+      "native_comparison_diagnostics_scripts": "The reserved __oracle__ outcome describes a script's unavailable reference comparison, not an extracted native binding.",
+      "variant_counts": "Exact textual changes in same-source parsed binding maps. Lost and changed-text sets are separate observations, not equivalent-form or wrong-result determinations. Variant losses may overlap; failed executions may hide all visible bindings.",
+      "invalid_trace_pairs": "Compared scripts where the full or variant direct-counter measurement is invalid. These remain in textual binding comparisons, not in direct-counter aggregates."
+    }
+  },
+  "direct_delegate_measurements": {
+    "full": {
+      "valid_cases": 381,
+      "invalid_cases": [
+        {
+          "script": "corpus/code-KiLCA/mag_drift",
+          "case": "case-0049",
+          "reasons": [
+            "missing-trace",
+            "incomplete-native-execution: timeout"
+          ]
+        }
+      ],
+      "delegates": {
+        "flint-exact": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 303,
+          "cases_with_successes": 303,
+          "attempts": 68051,
+          "successes": 68051
+        },
+        "flint-algebraic": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 23,
+          "cases_with_successes": 23,
+          "attempts": 231,
+          "successes": 231
+        },
+        "symengine-eval": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 12,
+          "cases_with_successes": 6,
+          "attempts": 28,
+          "successes": 16
+        }
+      }
+    },
+    "flint-exact-off": {
+      "valid_cases": 381,
+      "invalid_cases": [
+        {
+          "script": "corpus/code-KiLCA/mag_drift",
+          "case": "case-0049",
+          "reasons": [
+            "missing-trace",
+            "incomplete-native-execution: timeout"
+          ]
+        }
+      ],
+      "delegates": {
+        "flint-exact": {
+          "cases": 381,
+          "enabled_cases": 0,
+          "disabled_cases": 381,
+          "cases_with_attempts": 303,
+          "cases_with_successes": 0,
+          "attempts": 31493,
+          "successes": 0
+        },
+        "flint-algebraic": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 23,
+          "cases_with_successes": 23,
+          "attempts": 91,
+          "successes": 91
+        },
+        "symengine-eval": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 12,
+          "cases_with_successes": 6,
+          "attempts": 24,
+          "successes": 16
+        }
+      }
+    },
+    "flint-algebraic-off": {
+      "valid_cases": 382,
+      "invalid_cases": [],
+      "delegates": {
+        "flint-exact": {
+          "cases": 382,
+          "enabled_cases": 382,
+          "disabled_cases": 0,
+          "cases_with_attempts": 304,
+          "cases_with_successes": 304,
+          "attempts": 216507,
+          "successes": 216507
+        },
+        "flint-algebraic": {
+          "cases": 382,
+          "enabled_cases": 0,
+          "disabled_cases": 382,
+          "cases_with_attempts": 23,
+          "cases_with_successes": 0,
+          "attempts": 69,
+          "successes": 0
+        },
+        "symengine-eval": {
+          "cases": 382,
+          "enabled_cases": 382,
+          "disabled_cases": 0,
+          "cases_with_attempts": 12,
+          "cases_with_successes": 6,
+          "attempts": 30,
+          "successes": 16
+        }
+      }
+    },
+    "flint-direct-off": {
+      "valid_cases": 381,
+      "invalid_cases": [
+        {
+          "script": "corpus/code-KiLCA/mag_drift",
+          "case": "case-0049",
+          "reasons": [
+            "missing-trace",
+            "incomplete-native-execution: timeout"
+          ]
+        }
+      ],
+      "delegates": {
+        "flint-exact": {
+          "cases": 381,
+          "enabled_cases": 0,
+          "disabled_cases": 381,
+          "cases_with_attempts": 303,
+          "cases_with_successes": 0,
+          "attempts": 31493,
+          "successes": 0
+        },
+        "flint-algebraic": {
+          "cases": 381,
+          "enabled_cases": 0,
+          "disabled_cases": 381,
+          "cases_with_attempts": 23,
+          "cases_with_successes": 0,
+          "attempts": 59,
+          "successes": 0
+        },
+        "symengine-eval": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 12,
+          "cases_with_successes": 6,
+          "attempts": 24,
+          "successes": 16
+        }
+      }
+    },
+    "symengine-eval-off": {
+      "valid_cases": 381,
+      "invalid_cases": [
+        {
+          "script": "corpus/code-KiLCA/mag_drift",
+          "case": "case-0049",
+          "reasons": [
+            "missing-trace",
+            "incomplete-native-execution: timeout"
+          ]
+        }
+      ],
+      "delegates": {
+        "flint-exact": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 303,
+          "cases_with_successes": 303,
+          "attempts": 68043,
+          "successes": 68043
+        },
+        "flint-algebraic": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 23,
+          "cases_with_successes": 23,
+          "attempts": 231,
+          "successes": 231
+        },
+        "symengine-eval": {
+          "cases": 381,
+          "enabled_cases": 0,
+          "disabled_cases": 381,
+          "cases_with_attempts": 12,
+          "cases_with_successes": 0,
+          "attempts": 25,
+          "successes": 0
+        }
+      }
+    },
+    "all-instrumented-direct-off": {
+      "valid_cases": 381,
+      "invalid_cases": [
+        {
+          "script": "corpus/code-KiLCA/mag_drift",
+          "case": "case-0049",
+          "reasons": [
+            "missing-trace",
+            "incomplete-native-execution: timeout"
+          ]
+        }
+      ],
+      "delegates": {
+        "flint-exact": {
+          "cases": 381,
+          "enabled_cases": 0,
+          "disabled_cases": 381,
+          "cases_with_attempts": 303,
+          "cases_with_successes": 0,
+          "attempts": 31489,
+          "successes": 0
+        },
+        "flint-algebraic": {
+          "cases": 381,
+          "enabled_cases": 0,
+          "disabled_cases": 381,
+          "cases_with_attempts": 23,
+          "cases_with_successes": 0,
+          "attempts": 59,
+          "successes": 0
+        },
+        "symengine-eval": {
+          "cases": 381,
+          "enabled_cases": 0,
+          "disabled_cases": 381,
+          "cases_with_attempts": 12,
+          "cases_with_successes": 0,
+          "attempts": 21,
+          "successes": 0
+        }
+      }
+    },
+    "yacas-off": {
+      "valid_cases": 381,
+      "invalid_cases": [
+        {
+          "script": "corpus/code-KiLCA/mag_drift",
+          "case": "case-0049",
+          "reasons": [
+            "missing-trace",
+            "incomplete-native-execution: timeout"
+          ]
+        }
+      ],
+      "delegates": {
+        "flint-exact": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 303,
+          "cases_with_successes": 303,
+          "attempts": 68051,
+          "successes": 68051
+        },
+        "flint-algebraic": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 23,
+          "cases_with_successes": 23,
+          "attempts": 231,
+          "successes": 231
+        },
+        "symengine-eval": {
+          "cases": 381,
+          "enabled_cases": 381,
+          "disabled_cases": 0,
+          "cases_with_attempts": 12,
+          "cases_with_successes": 6,
+          "attempts": 28,
+          "successes": 16
+        }
+      }
+    }
+  },
+  "execution_coverage": {
+    "mathics": {
+      "complete": 288,
+      "partial": 0
+    },
+    "fortsym-wl": {
+      "complete": 107,
+      "partial": 257
+    }
+  },
+  "limits": [
+    "Comparison agreement is not an independent correctness proof.",
+    "Counter successes include conversion and projection calls.",
+    "Boundary-loss sets can overlap and do not allocate exclusive implementation shares.",
+    "Supplemental defect probes and repaired campaigns have separate identities."
+  ]
+}
