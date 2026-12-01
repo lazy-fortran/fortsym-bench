@@ -1,0 +1,85 @@
+{
+ "source_revisions": {
+  "fortsym": "dbdaf6af3a94259edfdf7898a70db24d5eb46bc2",
+  "fortsym-bench": "7dbae367f744b8535aa03dc3de656cfaa43c645c",
+  "fortgen": "d798253805264d7f334249212267212e2c928bdd",
+  "fortplot": "35a9cd26ab20cf50ba6f7347d7daf13566e0dc91",
+  "yacas": "afade5b432c9d602daefe58abfd88bd985d73e51"
+ },
+ "source_trees": {
+  "fortsym": "313ee71725c87f123f0e515c7b2dcf61cc453ee0",
+  "fortsym-bench": "c3ca19bc9ea7ad7f71226f02c45ab5e6226501a3",
+  "fortgen": "219babf27cac6c99476d5783ddf3004516d534d4",
+  "fortplot": "50d3b60cfed328cad20459d81783f1f89f11b733",
+  "yacas": "8e56f69f772cade9b65d51dc599d901d7155c6f6"
+ },
+ "compiler": {
+  "gfortran": "GNU Fortran (Debian 12.2.0-14+deb12u1) 12.2.0\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "g++": "g++ (Debian 12.2.0-14+deb12u1) 12.2.0\nCopyright (C) 2022 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+  "cmake": "cmake version 3.25.1\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake)."
+ },
+ "python": "3.11.2",
+ "platform": "Linux-6.1.0-52-amd64-x86_64-with-glibc2.36",
+ "packages": {
+  "sympy": "1.14.0",
+  "Mathics3": "10.0.1",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+ },
+ "host": "<compute-node>",
+ "kernel": "6.1.0-52-amd64",
+ "libc_sha256": "6b4a45352fd0c540a9c7c718f35ce8c8e46a4e482f9d3885a910c32d1a0e1421",
+ "loader_sha256": "02bcda52c1a5dfc236f94d9e5255b4a0e26347d8a372a5223b650e31f291ce3c",
+ "binaries": {
+  "full": {
+   "path": "native/build/bin/fortsym_wl_run",
+   "sha256": "618214343affa682b316d754e230ae6ff49d69d73686169560ff8f554d96bf08",
+   "ldd": "linux-vdso.so.1 (0x00007ffd3a961000)\n\tlibfortsym.so => native/build/lib/libfortsym.so (0x00007f8eeca8c000)\n\tlibgfortran.so.5 => /lib/x86_64-linux-gnu/libgfortran.so.5 (0x00007f8eec600000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f8eec41e000)\n\tlibfortgen.so => native/build/lib/libfortgen.so (0x00007f8eec9fc000)\n\tlibfortplot.so => native/build/lib/libfortplot.so (0x00007f8eec046000)\n\tlibstdc++.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6 (0x00007f8eebd91000)\n\tlibsymengine.so.0.14 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14 (0x00007f8eeb770000)\n\tlibgmp.so.10 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10 (0x00007f8eec951000)\n\tlibmpfr.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6 (0x00007f8eeb6b0000)\n\tlibflint.so.24 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24 (0x00007f8eeaa3d000)\n\tlibyacas.so => native/build/lib/libyacas.so (0x00007f8eea98c000)\n\tlibquadmath.so.0 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0 (0x00007f8eec906000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f8eea8ac000)\n\tlibgcc_s.so.1 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1 (0x00007f8eec8d8000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f8eecf27000)\n\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f8eec8d1000)\n\tlibmpc.so.3 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3 (0x00007f8eea889000)\n\tlibyacas_mp.so => native/build/lib/libyacas_mp.so (0x00007f8eea87c000)",
+   "library_sha256": {
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1": "5444fbe71e8cfe3bd05cdf2b44bd8c2e553e6e7e276977089b5e4e1a1ceed531",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3": "0db698ec9037a53cc1438424e2c10f017ea4803f3d472d310a44ffeef3b45745",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6": "3c17d6de615c27377c6a2fb2dd273f7ce2271a8a08e8c0cf0688f428c36d258f",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0": "9fa4807097fa47da1815765f0a43177c45e7ec7cc94e44cfa95a4c3a1a341ee6",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6": "10f0d3c46c070acd4abea2ccf2500ff0ec77e9b90154b82ea2720dba05510cb9",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24": "650dcec21e7a7c7cca7b1ec92333120d1d0b306da2022a758246acb66ce12f3c",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14": "cc2011647adcb76ae2044191205d617a87f6d2f702b932a913e50b4153dd5cb0",
+    "native/build/lib/libfortgen.so": "2430dae59200cbfa0c5e42d633e16db9cc1b88a38ae83c09f7f3d2296b87bcc0",
+    "native/build/lib/libfortplot.so": "a40954325c6bdda368efd48cd4e911aa8b37c09381564aed1be028d656732c21",
+    "native/build/lib/libfortsym.so": "fb134c3e89834e2a0c0583f4b2d16069b6d53a7035388f1b5673a4d0e2e97f74",
+    "native/build/lib/libyacas.so": "16b42a18636a0b04ecae06039427897dba4134a6cfdd48b6f8c8a2eb328cccf4",
+    "native/build/lib/libyacas_mp.so": "bb640afe56c722c69da3a46081dcfd2151c8e1193f9e47ef65fbaf09b34d78ff",
+    "/lib/x86_64-linux-gnu/libc.so.6": "6b4a45352fd0c540a9c7c718f35ce8c8e46a4e482f9d3885a910c32d1a0e1421",
+    "/lib/x86_64-linux-gnu/libdl.so.2": "95d521b2c39fd0333271b6fdcdddff878ae82001a304313a837b8e728ebe3cb1",
+    "/lib/x86_64-linux-gnu/libgfortran.so.5": "59811b6f7cff9cc414fcca4f5c29deaed251d410a2384602f323cf011a845877",
+    "/lib/x86_64-linux-gnu/libm.so.6": "7f2ca87f652f56b094462474b076749e90e689d0ecb9cb63c7679820b271b4e7",
+    "/lib64/ld-linux-x86-64.so.2": "02bcda52c1a5dfc236f94d9e5255b4a0e26347d8a372a5223b650e31f291ce3c"
+   },
+   "CMakeCache.txt_sha256": "9a45cc43093dc5dd5fb3ffaecd9ab116d83e84a062e1bbb36e972c7a2f13c9cc",
+   "compile_commands.json_sha256": "fd87eb3c5b44c3ff4023aecfe3cf223cd9e1cfdbfcf68ed1f78fa20a0bb3b330"
+  },
+  "yacas-off": {
+   "path": "native/build-no-yacas/bin/fortsym_wl_run",
+   "sha256": "e13453ea8c80d3b105f655c8ee421b51c29f54ac7871fbf6b5661b0bd7aee58c",
+   "ldd": "linux-vdso.so.1 (0x00007ffc3890a000)\n\tlibfortsym.so => native/build-no-yacas/lib/libfortsym.so (0x00007f8c58ee1000)\n\tlibgfortran.so.5 => /lib/x86_64-linux-gnu/libgfortran.so.5 (0x00007f8c58a00000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f8c58cd6000)\n\tlibstdc++.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6 (0x00007f8c5874b000)\n\tlibsymengine.so.0.14 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14 (0x00007f8c5812a000)\n\tlibgmp.so.10 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10 (0x00007f8c58081000)\n\tlibmpfr.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6 (0x00007f8c57fc1000)\n\tlibflint.so.24 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24 (0x00007f8c5734e000)\n\tlibquadmath.so.0 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0 (0x00007f8c57305000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f8c57225000)\n\tlibgcc_s.so.1 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1 (0x00007f8c571f7000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f8c59632000)\n\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f8c58ccd000)\n\tlibmpc.so.3 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3 (0x00007f8c571d4000)",
+   "library_sha256": {
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1": "5444fbe71e8cfe3bd05cdf2b44bd8c2e553e6e7e276977089b5e4e1a1ceed531",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3": "0db698ec9037a53cc1438424e2c10f017ea4803f3d472d310a44ffeef3b45745",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6": "3c17d6de615c27377c6a2fb2dd273f7ce2271a8a08e8c0cf0688f428c36d258f",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0": "9fa4807097fa47da1815765f0a43177c45e7ec7cc94e44cfa95a4c3a1a341ee6",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6": "10f0d3c46c070acd4abea2ccf2500ff0ec77e9b90154b82ea2720dba05510cb9",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24": "650dcec21e7a7c7cca7b1ec92333120d1d0b306da2022a758246acb66ce12f3c",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14": "cc2011647adcb76ae2044191205d617a87f6d2f702b932a913e50b4153dd5cb0",
+    "native/build-no-yacas/lib/libfortsym.so": "a3b82825caddb34f0635276a5a691a31173b5b8a83dd5f92e36800ad2ad0ba0e",
+    "/lib/x86_64-linux-gnu/libc.so.6": "6b4a45352fd0c540a9c7c718f35ce8c8e46a4e482f9d3885a910c32d1a0e1421",
+    "/lib/x86_64-linux-gnu/libdl.so.2": "95d521b2c39fd0333271b6fdcdddff878ae82001a304313a837b8e728ebe3cb1",
+    "/lib/x86_64-linux-gnu/libgfortran.so.5": "59811b6f7cff9cc414fcca4f5c29deaed251d410a2384602f323cf011a845877",
+    "/lib/x86_64-linux-gnu/libm.so.6": "7f2ca87f652f56b094462474b076749e90e689d0ecb9cb63c7679820b271b4e7",
+    "/lib64/ld-linux-x86-64.so.2": "02bcda52c1a5dfc236f94d9e5255b4a0e26347d8a372a5223b650e31f291ce3c"
+   },
+   "CMakeCache.txt_sha256": "8d65066c9bb1cd669aeb8977b8b5979f177c540525a7944dfd67e90e85e28fc9",
+   "compile_commands.json_sha256": "6a4589ff611c82b0138a9de63d5038c4a99609628f9c3ea7a15cc32a74d6bbb5"
+  }
+ }
+}

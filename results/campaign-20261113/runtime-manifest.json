@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "build_manifest_sha256": "135c035c48d9e8393362ff2ac8c764dc2dde7115bde6238f4db46b21731ba877",
+ "sources": {
+  "fortsym": {
+   "revision": "dbdaf6af3a94259edfdf7898a70db24d5eb46bc2",
+   "tree": "313ee71725c87f123f0e515c7b2dcf61cc453ee0",
+   "clean": true
+  },
+  "fortsym-bench": {
+   "revision": "7dbae367f744b8535aa03dc3de656cfaa43c645c",
+   "tree": "c3ca19bc9ea7ad7f71226f02c45ab5e6226501a3",
+   "clean": true
+  },
+  "fortgen": {
+   "revision": "d798253805264d7f334249212267212e2c928bdd",
+   "tree": "219babf27cac6c99476d5783ddf3004516d534d4",
+   "clean": true
+  },
+  "fortplot": {
+   "revision": "35a9cd26ab20cf50ba6f7347d7daf13566e0dc91",
+   "tree": "50d3b60cfed328cad20459d81783f1f89f11b733",
+   "clean": true
+  },
+  "yacas": {
+   "revision": "afade5b432c9d602daefe58abfd88bd985d73e51",
+   "tree": "8e56f69f772cade9b65d51dc599d901d7155c6f6",
+   "clean": true
+  }
+ },
+ "runtime_environments": {
+  "full": {
+   "binary": "native/build/bin/fortsym_wl_run",
+   "binary_sha256": "618214343affa682b316d754e230ae6ff49d69d73686169560ff8f554d96bf08",
+   "LD_LIBRARY_PATH": "native/build/lib:<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib:<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib",
+   "ldd": "linux-vdso.so.1 (0x00007ffca43e8000)\n\tlibfortsym.so => native/build/lib/libfortsym.so (0x00007fc9ee51d000)\n\tlibgfortran.so.5 => /lib/x86_64-linux-gnu/libgfortran.so.5 (0x00007fc9ee200000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fc9ee01e000)\n\tlibfortgen.so => native/build/lib/libfortgen.so (0x00007fc9edfb7000)\n\tlibfortplot.so => native/build/lib/libfortplot.so (0x00007fc9edbdf000)\n\tlibstdc++.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6 (0x00007fc9ed92a000)\n\tlibsymengine.so.0.14 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14 (0x00007fc9ed309000)\n\tlibgmp.so.10 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10 (0x00007fc9ed260000)\n\tlibmpfr.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6 (0x00007fc9ed1a0000)\n\tlibflint.so.24 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24 (0x00007fc9ec52d000)\n\tlibyacas.so => native/build/lib/libyacas.so (0x00007fc9ec47c000)\n\tlibquadmath.so.0 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0 (0x00007fc9ec433000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fc9ec353000)\n\tlibgcc_s.so.1 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1 (0x00007fc9ec325000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007fc9ee9b8000)\n\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007fc9ee4e9000)\n\tlibmpc.so.3 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3 (0x00007fc9ec302000)\n\tlibyacas_mp.so => native/build/lib/libyacas_mp.so (0x00007fc9ee4dc000)",
+   "library_sha256": {
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1": "5444fbe71e8cfe3bd05cdf2b44bd8c2e553e6e7e276977089b5e4e1a1ceed531",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3": "0db698ec9037a53cc1438424e2c10f017ea4803f3d472d310a44ffeef3b45745",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6": "3c17d6de615c27377c6a2fb2dd273f7ce2271a8a08e8c0cf0688f428c36d258f",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0": "9fa4807097fa47da1815765f0a43177c45e7ec7cc94e44cfa95a4c3a1a341ee6",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6": "10f0d3c46c070acd4abea2ccf2500ff0ec77e9b90154b82ea2720dba05510cb9",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24": "650dcec21e7a7c7cca7b1ec92333120d1d0b306da2022a758246acb66ce12f3c",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14": "cc2011647adcb76ae2044191205d617a87f6d2f702b932a913e50b4153dd5cb0",
+    "native/build/lib/libfortgen.so": "2430dae59200cbfa0c5e42d633e16db9cc1b88a38ae83c09f7f3d2296b87bcc0",
+    "native/build/lib/libfortplot.so": "a40954325c6bdda368efd48cd4e911aa8b37c09381564aed1be028d656732c21",
+    "native/build/lib/libfortsym.so": "fb134c3e89834e2a0c0583f4b2d16069b6d53a7035388f1b5673a4d0e2e97f74",
+    "native/build/lib/libyacas.so": "16b42a18636a0b04ecae06039427897dba4134a6cfdd48b6f8c8a2eb328cccf4",
+    "native/build/lib/libyacas_mp.so": "bb640afe56c722c69da3a46081dcfd2151c8e1193f9e47ef65fbaf09b34d78ff",
+    "/lib/x86_64-linux-gnu/libc.so.6": "6b4a45352fd0c540a9c7c718f35ce8c8e46a4e482f9d3885a910c32d1a0e1421",
+    "/lib/x86_64-linux-gnu/libdl.so.2": "95d521b2c39fd0333271b6fdcdddff878ae82001a304313a837b8e728ebe3cb1",
+    "/lib/x86_64-linux-gnu/libgfortran.so.5": "59811b6f7cff9cc414fcca4f5c29deaed251d410a2384602f323cf011a845877",
+    "/lib/x86_64-linux-gnu/libm.so.6": "7f2ca87f652f56b094462474b076749e90e689d0ecb9cb63c7679820b271b4e7",
+    "/lib64/ld-linux-x86-64.so.2": "02bcda52c1a5dfc236f94d9e5255b4a0e26347d8a372a5223b650e31f291ce3c"
+   }
+  },
+  "yacas-off": {
+   "binary": "native/build-no-yacas/bin/fortsym_wl_run",
+   "binary_sha256": "e13453ea8c80d3b105f655c8ee421b51c29f54ac7871fbf6b5661b0bd7aee58c",
+   "LD_LIBRARY_PATH": "native/build-no-yacas/lib:native/build/lib:<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib:<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib",
+   "ldd": "linux-vdso.so.1 (0x00007ffddafc3000)\n\tlibfortsym.so => native/build-no-yacas/lib/libfortsym.so (0x00007f5c45908000)\n\tlibgfortran.so.5 => /lib/x86_64-linux-gnu/libgfortran.so.5 (0x00007f5c45600000)\n\tlibc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f5c4541e000)\n\tlibstdc++.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6 (0x00007f5c45169000)\n\tlibsymengine.so.0.14 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14 (0x00007f5c44b48000)\n\tlibgmp.so.10 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10 (0x00007f5c44a9f000)\n\tlibmpfr.so.6 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6 (0x00007f5c449df000)\n\tlibflint.so.24 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24 (0x00007f5c43d6c000)\n\tlibquadmath.so.0 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0 (0x00007f5c43d23000)\n\tlibm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f5c43c43000)\n\tlibgcc_s.so.1 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1 (0x00007f5c43c15000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f5c46059000)\n\tlibdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f5c458d6000)\n\tlibmpc.so.3 => <first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3 (0x00007f5c43bf2000)",
+   "library_sha256": {
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgcc_s.so.1": "5444fbe71e8cfe3bd05cdf2b44bd8c2e553e6e7e276977089b5e4e1a1ceed531",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libgmp.so.10": "71a072c91addce36c8abd431c35a0662f942bd373b04305f06d4878066323f87",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpc.so.3": "0db698ec9037a53cc1438424e2c10f017ea4803f3d472d310a44ffeef3b45745",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libmpfr.so.6": "3c17d6de615c27377c6a2fb2dd273f7ce2271a8a08e8c0cf0688f428c36d258f",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libquadmath.so.0": "9fa4807097fa47da1815765f0a43177c45e7ec7cc94e44cfa95a4c3a1a341ee6",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/.pixi/envs/default/lib/libstdc++.so.6": "10f0d3c46c070acd4abea2ccf2500ff0ec77e9b90154b82ea2720dba05510cb9",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libflint.so.24": "650dcec21e7a7c7cca7b1ec92333120d1d0b306da2022a758246acb66ce12f3c",
+    "<first-run-root>/cache/fortsym-check/deps-71c7e21436b228da/prefix/lib/libsymengine.so.0.14": "cc2011647adcb76ae2044191205d617a87f6d2f702b932a913e50b4153dd5cb0",
+    "native/build-no-yacas/lib/libfortsym.so": "a3b82825caddb34f0635276a5a691a31173b5b8a83dd5f92e36800ad2ad0ba0e",
+    "/lib/x86_64-linux-gnu/libc.so.6": "6b4a45352fd0c540a9c7c718f35ce8c8e46a4e482f9d3885a910c32d1a0e1421",
+    "/lib/x86_64-linux-gnu/libdl.so.2": "95d521b2c39fd0333271b6fdcdddff878ae82001a304313a837b8e728ebe3cb1",
+    "/lib/x86_64-linux-gnu/libgfortran.so.5": "59811b6f7cff9cc414fcca4f5c29deaed251d410a2384602f323cf011a845877",
+    "/lib/x86_64-linux-gnu/libm.so.6": "7f2ca87f652f56b094462474b076749e90e689d0ecb9cb63c7679820b271b4e7",
+    "/lib64/ld-linux-x86-64.so.2": "02bcda52c1a5dfc236f94d9e5255b4a0e26347d8a372a5223b650e31f291ce3c"
+   }
+  }
+ },
+ "python_distributions": {
+  "platformdirs": {
+   "version": "4.14.5",
+   "record_sha256": "748510a85e30308c00d79530aa61adbc0965f7ba6edb8e4b1c35ba309b895ff0",
+   "direct_url": null
+  },
+  "flexparser": {
+   "version": "0.4",
+   "record_sha256": "118718b3baaef4f105c94e63bf33cb4d07f719927641e89cb6844cce6eb4c964",
+   "direct_url": null
+  },
+  "palettable": {
+   "version": "3.3.3",
+   "record_sha256": "99230a66bedb403ee104f374c0cf8208df18607cf9415dc5ee20fff300a39df9",
+   "direct_url": null
+  },
+  "typing_extensions": {
+   "version": "4.16.0",
+   "record_sha256": "9e07fea845cac76293d927afa7157a14ecba39b318bc8af236b8de530b7656c1",
+   "direct_url": null
+  },
+  "mpmath": {
+   "version": "1.3.0",
+   "record_sha256": "09cbd04e87d0c5ab64aab08291b31883e4ea27e8d2c640710e0beb1995e86b9b",
+   "direct_url": null
+  },
+  "Mathics3_Scanner": {
+   "version": "10.0.1",
+   "record_sha256": "6a32d1e04d5c42b9d48d0e9629d363b630aa1395013a6a3354d2c603dde873c8",
+   "direct_url": null
+  },
+  "urllib3": {
+   "version": "2.8.0",
+   "record_sha256": "1753d325c8936a612ecdc947e686ade56b21f591fbb7518330cb0f2f7619c330",
+   "direct_url": null
+  },
+  "python-dateutil": {
+   "version": "4.0.0",
+   "record_sha256": "8eb8af9b580133411716fcc5be769bb547e537bc127a4a6ebf2d92e182e80cfd",
+   "direct_url": null
+  },
+  "numpy": {
+   "version": "2.4.6",
+   "record_sha256": "38ad6ce30fa801ee61806427021c5dec59de843ed06c6ee89e7114d68ac667ec",
+   "direct_url": null
+  },
+  "setuptools": {
+   "version": "84.2.1",
+   "record_sha256": "03f770e022ed5af62052917e3441590b97d7f58ee66e514c343861cc38866d47",
+   "direct_url": null
+  },
+  "fortsym-bench": {
+   "version": "0.1.0",
+   "record_sha256": "cd791b9c090c3f502cc8b145b1a902ce3533b82e634b248e6bdcdbee54b5e3d6",
+   "direct_url": "{\"url\":\"file://bench\",\"dir_info\":{\"editable\":true}}"
+  },
+  "Mathics3": {
+   "version": "10.0.1",
+   "record_sha256": "6fe82587ca10195e7019c19dbe796afe574635147a269ef6529512dacb0d41b5",
+   "direct_url": null
+  },
+  "chardet": {
+   "version": "7.7.0",
+   "record_sha256": "36bf4228fe7e4e3be3e31373a99062776bb9a9eb8e4b3fcc53cca210bdd1d86c",
+   "direct_url": null
+  },
+  "idna": {
+   "version": "3.20",
+   "record_sha256": "40da34a9858c9547db3688f35db6a890cdc3506fd8fc7da71a2114191c7dcd8a",
+   "direct_url": null
+  },
+  "tzdata": {
+   "version": "2026.6",
+   "record_sha256": "7264b3a15cf0a62ca4fe8429e35ae78fe380d58878647cefc95c42f19210ad1e",
+   "direct_url": null
+  },
+  "Timed-Threads": {
+   "version": "2.0.0",
+   "record_sha256": "05e1e9dbe22f3d0bec800787ef52bf8d4134a5db0072e637ec752c1ff01d6b85",
+   "direct_url": null
+  },
+  "pillow": {
+   "version": "13.0.0",
+   "record_sha256": "76ec3ae6b42bb64e7fcefd7aff51bc86e145342ded7441d026d6c7979824f99f",
+   "direct_url": null
+  },
+  "click": {
+   "version": "8.5.1",
+   "record_sha256": "9e724411879c4a1987f62c7c6e7efc34631c3618884d2133d783b729f2423421",
+   "direct_url": null
+  },
+  "Pympler": {
+   "version": "1.1",
+   "record_sha256": "816472d83f84c888cf0fb6f0dfafa940013cd4c1ea683be7072575855abf7795",
+   "direct_url": null
+  },
+  "PyYAML": {
+   "version": "6.0.3",
+   "record_sha256": "f8a1374bf039bdabe621fd8d751ccb99a1e0816d965110c2669a5d52481d7154",
+   "direct_url": null
+  },
+  "scipy": {
+   "version": "1.17.1",
+   "record_sha256": "7b3d4ee75e870bd25c76123f62ece04658e23b89623fe4684f4ef4bfa245f7f7",
+   "direct_url": null
+  },
+  "certifi": {
+   "version": "2026.10.23",
+   "record_sha256": "581dda50610347979dc0cd08ce2c41aecbf5ad02caa7048407d35f968d107b53",
+   "direct_url": null
+  },
+  "flexcache": {
+   "version": "0.3",
+   "record_sha256": "36c96a9fe853ed423ab17dde2a30e66ab68fb2489a3f874f7806a3e11f45c8f7",
+   "direct_url": null
+  },
+  "requests": {
+   "version": "2.34.2",
+   "record_sha256": "fc8c5216d0e865d815bd04cc240b5adc5d56f6c3dbe9aef3b4ea3b83d735bdfe",
+   "direct_url": null
+  },
+  "charset-normalizer": {
+   "version": "3.5.2",
+   "record_sha256": "f2fc6fd7cd4ba1b75f7a4faae4d7ae43a4a61020f48d785a0d83f54ebd9c1980",
+   "direct_url": null
+  },
+  "Pint": {
+   "version": "0.25.3",
+   "record_sha256": "daa091f88b59d780102fcbfc17724ca9253637d753302d7ea94800f0ee10565e",
+   "direct_url": null
+  },
+  "sympy": {
+   "version": "1.14.0",
+   "record_sha256": "b7625b47448ccdba25f64787bb3e0d79b06f8373784031fa224c56e808058a73",
+   "direct_url": null
+  }
+ },
+ "python_executable": {
+  "path": "venv/bin/python",
+  "sha256": "6d972cf21be56fe3c947ab6ba257ff8d08c342dd2714442986791bd9a6dfabfe"
+ }
+}
